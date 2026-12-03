@@ -1,0 +1,10 @@
+po_number,line,sku,description,qty_ordered,qty_usable,qty_damaged,open_qty,expected_date,last_receipt,days_late,reason,claim_value
+PO-1041,1,SKU-3001,Sample item 3001,600.0,600.0,0,0.0,2026-10-23,2026-10-21,0,matched,0.0
+PO-1041,2,SKU-3002,Sample item 3002,240.0,240.0,0,0.0,2026-10-23,2026-10-21,0,matched,0.0
+PO-1042,1,SKU-3003,Sample item 3003,480.0,480.0,0,0.0,2026-10-30,2026-11-10,11,late,0.0
+PO-1042,2,SKU-3004,Sample item 3004,240.0,200.0,0,40.0,2026-10-30,2026-11-10,11,short,168.0
+PO-1043,1,SKU-3005,Sample item 3005,300.0,300.0,0,0.0,2026-11-06,2026-11-05,0,matched,0.0
+PO-1043,2,SKU-3006,Sample item 3006,120.0,96.0,24.0,24.0,2026-11-06,2026-11-05,0,damaged,72.0
+PO-1044,1,SKU-3007,Sample item 3007,90.0,90.0,0,0.0,2026-11-13,2026-11-19,6,late,0.0
+PO-1044,2,SKU-3008,Sample item 3008,150.0,165.0,0,0.0,2026-11-13,2026-11-19,6,over,0.0
+PO-1045,1,SKU-3009,Sample item 3009,720.0,720.0,0,0.0,2026-11-20,2026-11-25,5,late,0.0
